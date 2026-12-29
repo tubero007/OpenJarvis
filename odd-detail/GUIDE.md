@@ -1,6 +1,6 @@
 # The Odd Detail: how to make a video
 
-Faceless vertical explainers (1080x1920, 30 fps, 21-35 s). One everyday thing, one surprising true fact.
+Faceless vertical explainers (1080x1920, 30 fps, usually 21-30 s; see Money for the weekly longer one). One everyday thing, one surprising true fact.
 
 ## Script
 - Open with "Wait!" then a surprising question. Short, punchy sentences, one per entry.
@@ -27,3 +27,14 @@ Faceless vertical explainers (1080x1920, 30 fps, 21-35 s). One everyday thing, o
 5. Copy `build/video.mp4` to `videos/<name>.mp4`.
 
 The voice is a fixed blend set in `audio.py`. Do not change it.
+
+## Money
+Goal: qualify for payouts on TikTok, YouTube and Instagram. Rules checked 2026-12-29; recheck the official pages monthly.
+- TikTok Creator Rewards: 18+, 10,000 followers, 100,000 views in 30 days, personal account, original videos of at least one minute. https://www.tiktok.com/creator-academy/article/creator-rewards-program
+- YouTube bars channels whose videos feel interchangeable or mass-produced from a template, AI-made or not. AI use itself is allowed. https://support.google.com/youtube/answer/1311392
+- Instagram: thresholds vary by feature and sources conflict. Check the account's own dashboard.
+
+What that means for every video:
+- Make it clearly its own: new drawings, a different structure or visual idea from the last three, and a real point of view or explanation, not just a fact read aloud. Vary the opening line; "Wait!" is not required every time.
+- One video a week (Wednesday) runs 61-75 s, so it can count on TikTok. It needs enough story to hold attention. Compare its watch time with the short ones; stop the test if it clearly loses people.
+- Always label as AI-generated. Never buy followers or views, or use engagement tricks.

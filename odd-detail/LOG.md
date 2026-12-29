@@ -5,9 +5,9 @@ Made before this kit: popcorn prices, gym memberships, $9.99 pricing, jiu-jitsu 
 | Date | Video | Status |
 |---|---|---|
 | 2026-12-28 | secret-blue-belt | scheduled |
-| 2026-12-29 | gas-price | approved (1 of 3), scheduled |
+| 2026-12-29 | gas-price | approved, scheduled |
 
-Approvals so far: 1 of 3. After 3, videos post without asking.
+Videos post without asking, as long as they pass every final check (owner's decision, 2026-12-28).
 
 ## Sources
 - gas-price: https://auto.howstuffworks.com/fuel-efficiency/fuel-consumption/why-is-9-10-added-to-gas-prices.htm, https://www.usmint.gov/learn/history/historical-documents/coinage-act-of-april-2-1792
