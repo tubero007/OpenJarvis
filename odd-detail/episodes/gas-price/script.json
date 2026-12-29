@@ -1,0 +1,130 @@
+[
+ {
+  "scene": 0,
+  "say": "Wait!",
+  "caption": "Wait.",
+  "gap": 0.32,
+  "speed": 0.98,
+  "gain": 1.1
+ },
+ {
+  "scene": 0,
+  "say": "Why do gas prices end in nine TENTHS of a cent?",
+  "caption": "Why do gas prices end in *NINE* *TENTHS* of a cent?",
+  "gap": 0.38,
+  "speed": 1.14,
+  "gain": 1.05
+ },
+ {
+  "scene": 1,
+  "say": "You can't pay that.",
+  "caption": "You can't *pay* that.",
+  "gap": 0.12,
+  "speed": 1.12,
+  "gain": 1
+ },
+ {
+  "scene": 1,
+  "say": "There's no coin for it!",
+  "caption": "There's *NO* *COIN* for it.",
+  "gap": 0.35,
+  "speed": 1.08,
+  "gain": 1.05
+ },
+ {
+  "scene": 2,
+  "say": "It goes back to the nineteen thirties.",
+  "caption": "It goes back to the *1930s.*",
+  "gap": 0.12,
+  "speed": 1.15,
+  "gain": 1
+ },
+ {
+  "scene": 2,
+  "say": "Gas cost pennies.",
+  "caption": "Gas cost *pennies.*",
+  "gap": 0.15,
+  "speed": 1.08,
+  "gain": 1
+ },
+ {
+  "scene": 3,
+  "say": "And gas taxes came in tiny fractions of a cent.",
+  "caption": "And gas taxes came in tiny *fractions* of a cent.",
+  "gap": 0.25,
+  "speed": 1.17,
+  "gain": 1
+ },
+ {
+  "scene": 4,
+  "say": "Rounding up a whole penny looked like a HUGE jump.",
+  "caption": "Rounding up a whole penny looked like a *HUGE* jump.",
+  "gap": 0.15,
+  "speed": 1.15,
+  "gain": 1.05
+ },
+ {
+  "scene": 4,
+  "say": "Gas stations just stuck the fraction on the sign.",
+  "caption": "Gas stations just stuck the *fraction* on the sign.",
+  "gap": 0.28,
+  "speed": 1.17,
+  "gain": 1
+ },
+ {
+  "scene": 5,
+  "say": "And it never left.",
+  "caption": "And it *NEVER* left.",
+  "gap": 0.3,
+  "speed": 0.98,
+  "gain": 1.05
+ },
+ {
+  "scene": 5,
+  "say": "Because three forty-nine feels cheaper than three fifty.",
+  "caption": "Because *$3.49* feels *cheaper* than $3.50.",
+  "gap": 0.42,
+  "speed": 1.12,
+  "gain": 1
+ },
+ {
+  "scene": 6,
+  "say": "Here's the odd detail.",
+  "caption": "Here's the odd detail:",
+  "gap": 0.45,
+  "speed": 0.95,
+  "gain": 1.08
+ },
+ {
+  "scene": 6,
+  "say": "A tenth of a cent has an official name.",
+  "caption": "A tenth of a cent has an official *NAME.*",
+  "gap": 0.28,
+  "speed": 1.03,
+  "gain": 1.03
+ },
+ {
+  "scene": 7,
+  "say": "Congress put it in the law in seventeen ninety-two.",
+  "caption": "Congress put it in the law in *1792.*",
+  "gap": 0.16,
+  "speed": 1.12,
+  "gain": 1
+ },
+ {
+  "scene": 7,
+  "say": "But the Mint never made the coin!",
+  "caption": "But the Mint *NEVER* made the coin.",
+  "gap": 0.42,
+  "speed": 1.04,
+  "gain": 1.05
+ },
+ {
+  "scene": 8,
+  "say": "Who knows what it's called?",
+  "caption": "Who knows what it's *called?*",
+  "gap": 0,
+  "speed": 1.02,
+  "gain": 1.08
+ }
+]
