@@ -1,0 +1,114 @@
+[
+ {
+  "scene": 0,
+  "say": "Why do so many people chase THIS belt for years?",
+  "caption": "Why do so many people chase *THIS* *belt* for years?",
+  "gap": 0.2,
+  "speed": 1.1,
+  "gain": 1.08
+ },
+ {
+  "scene": 0,
+  "say": "And then quit!",
+  "caption": "And then *QUIT?*",
+  "gap": 0.35,
+  "speed": 0.98,
+  "gain": 1.1
+ },
+ {
+  "scene": 1,
+  "say": "Blue belt lasts about three years.",
+  "caption": "Blue belt lasts about *3* *YEARS.*",
+  "gap": 0.15,
+  "speed": 1.1,
+  "gain": 1
+ },
+ {
+  "scene": 1,
+  "say": "And in all that time? Four little stripes.",
+  "caption": "And in all that time? *FOUR* little stripes.",
+  "gap": 0.28,
+  "speed": 1.1,
+  "gain": 1.03
+ },
+ {
+  "scene": 2,
+  "say": "That's one piece of tape every seven months.",
+  "caption": "That's one piece of tape every *7* *MONTHS.*",
+  "gap": 0.35,
+  "speed": 1.1,
+  "gain": 1
+ },
+ {
+  "scene": 3,
+  "say": "Now look at a slot machine.",
+  "caption": "Now look at a *slot* *machine.*",
+  "gap": 0.15,
+  "speed": 1.12,
+  "gain": 1.03
+ },
+ {
+  "scene": 3,
+  "say": "It pays out small, and at random.",
+  "caption": "It pays out small, and at *RANDOM.*",
+  "gap": 0.15,
+  "speed": 1.1,
+  "gain": 1
+ },
+ {
+  "scene": 3,
+  "say": "That's why people keep pulling.",
+  "caption": "That's why people keep *pulling.*",
+  "gap": 0.38,
+  "speed": 1.08,
+  "gain": 1
+ },
+ {
+  "scene": 4,
+  "say": "Here's the odd detail.",
+  "caption": "Here's the odd detail:",
+  "gap": 0.42,
+  "speed": 0.95,
+  "gain": 1.08
+ },
+ {
+  "scene": 5,
+  "say": "Researchers read twelve thousand diary entries from people at work.",
+  "caption": "Researchers read *12,000* diary entries from people at work.",
+  "gap": 0.18,
+  "speed": 1.14,
+  "gain": 1
+ },
+ {
+  "scene": 5,
+  "say": "The biggest boost was making progress.",
+  "caption": "The biggest boost was making *PROGRESS.*",
+  "gap": 0.22,
+  "speed": 1.08,
+  "gain": 1.03
+ },
+ {
+  "scene": 6,
+  "say": "Even tiny progress.",
+  "caption": "Even *TINY* progress.",
+  "gap": 0.4,
+  "speed": 0.98,
+  "gain": 1.05
+ },
+ {
+  "scene": 7,
+  "say": "Would more stripes save blue belts?",
+  "caption": "Would more stripes *SAVE* blue belts?",
+  "gap": 0.22,
+  "speed": 1.08,
+  "gain": 1.05
+ },
+ {
+  "scene": 7,
+  "say": "Or make them mean nothing?",
+  "caption": "Or make them mean *NOTHING?*",
+  "gap": 0,
+  "speed": 1.02,
+  "gain": 1.08
+ }
+]

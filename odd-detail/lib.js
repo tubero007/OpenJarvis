@@ -21,4 +21,4 @@ function cap(t){let l=D.lines.filter(l=>l.start-.05<=t).pop();if(!l)return;const
  for(const q of l.words){const m=x.measureText(q.w).width;if(w&&w+m>880){rows.push([]);w=0}rows.at(-1).push([q,m]);w+=m+sp}
  const top=430-(rows.length-1)*z*.58;rows.forEach((r,i)=>{let X=540-(r.reduce((a,q)=>a+q[1],0)+sp*(r.length-1))/2;for(const[q,m]of r){const p=(t-q.t+.05)/.16;if(p>0)at(X+m/2,top+i*z*1.14,.5+.5*back(p),0,()=>{const g=BG[l.scene],dk=g==N||g==R||g==G;tx(q.w,0,0,z,q.k?(g==R?N:dk?Y:R):dk?C:N)});X+=m+sp}})}
 window.draw=t=>{let s=0;D.scenes.forEach((a,i)=>{if(t>=a)s=i});const u=t-D.scenes[s];const ls=D.lines.filter(l=>l.scene==s);x.setTransform(1,0,0,1,0,0);x.fillStyle=BG[s];x.fillRect(0,0,1080,1920);rays(t,BG[s]==N?'#232d57':'rgba(255,255,255,.2)');S[s](t,u,ls.length>1?ls.at(-1).start-D.scenes[s]:9);cap(t);x.fillStyle='rgba(22,29,58,.18)';x.fillRect(0,1908,1080,12);x.fillStyle=R;x.fillRect(0,1908,1080*t/D.T,12);if(u<.1&&s){x.fillStyle=`rgba(255,255,255,${.6*(1-u/.1)})`;x.fillRect(0,0,1080,1920)}};
-window.init=async d=>{D=d;await document.fonts.load('90px M')}
+window.init=async d=>{D=d;await document.fonts.load('90px M');if(window.PRE)await PRE()}
