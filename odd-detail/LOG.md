@@ -5,8 +5,8 @@ Made before this kit: popcorn prices, gym memberships, $9.99 pricing, jiu-jitsu 
 | Date | Video | Status |
 |---|---|---|
 | 2026-12-28 | secret-blue-belt | posted (YouTube 2026-12-29) |
-| 2026-12-29 | gas-price | posted on Instagram and TikTok, YouTube scheduled 2026-12-30 8 am |
-| 2026-12-30 | blue-belt-quit | 10 am, Instagram, TikTok and YouTube |
+| 2026-12-29 | gas-price | posted (YouTube 2026-12-30) |
+| 2026-12-30 | blue-belt-quit | posted at noon on Instagram, TikTok and YouTube |
 
 Videos post without asking, as long as they pass every final check (owner's decision, 2026-12-28).
 
