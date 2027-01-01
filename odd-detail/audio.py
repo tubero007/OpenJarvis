@@ -1,16 +1,26 @@
 import numpy as np, soundfile as sf, json, re
 from kokoro_onnx import Kokoro
-import os,sys
+import os,sys,parselmouth
+from parselmouth.praat import call
 EP=sys.argv[1]; B=EP+'/build/'; os.makedirs(B,exist_ok=True)
 D=os.path.dirname(os.path.abspath(__file__))+'/models/'
 k=Kokoro(D+'kokoro-v1.0.onnx',D+'voices-v1.0.bin')
 L=[(l['scene'],l['say'],l['caption'],l['gap'],l['speed'],l['gain']) for l in json.load(open(EP+'/script.json'))]
-P=.95; ST=k.get_voice_style('am_michael')*.6+k.get_voice_style('am_fenrir')*.4
+P=.97; LIVELY=1.45
+def lively(a,k):
+    """Widen the rises and falls of the voice around its own middle pitch. Same voice, more energy."""
+    s=parselmouth.Sound(np.asarray(a,dtype=float),24000); m=call(s,'To Manipulation',.01,65,320); p=call(m,'Extract pitch tier')
+    n=call(p,'Get number of points')
+    if n<5: return np.asarray(a,dtype=float)
+    f=np.array([call(p,'Get value at index',i+1) for i in range(n)]); md=np.median(f)
+    call(p,'Formula',f'min(290, max(72, {md}*1.04*(self/{md})^{k}))'); call([p,m],'Replace pitch tier')
+    return call(m,'Get resynthesis (overlap-add)').values[0]
+ST0=None; ST=k.get_voice_style('am_michael')*.6+k.get_voice_style('am_fenrir')*.4
 sr=24000; out=[np.zeros(int(.1*sr))]; t=.1; lines=[]
 SAY=json.load(open(EP+'/spoken.json')) if os.path.exists(EP+'/spoken.json') else {}
 for sc,sp,cap,gap,spd,gn in L:
     a,_=k.create(sp,voice=ST,speed=spd/P,lang='en-us')
-    a=np.asarray(a,dtype=float).squeeze(); a=np.interp(np.arange(0,len(a)-1,P),np.arange(len(a)),a)
+    a=lively(np.asarray(a,dtype=float).squeeze(),LIVELY); a=np.interp(np.arange(0,len(a)-1,P),np.arange(len(a)),a)
     e=np.where(np.abs(a)>.002)[0]; a=a[max(0,e[0]-500):e[-1]+1200]
     a*=.09/np.sqrt((a**2).mean())*gn; a[-600:]*=np.linspace(1,0,600)
     d=len(a)/sr; ws=cap.split(); w=[len(SAY.get(x.strip('*'),x.strip('*')))+1.5 for x in ws]

@@ -1,122 +1,130 @@
 [
  {
   "scene": 0,
-  "say": "This ear isn't swollen.",
-  "caption": "This ear isn't *swollen.*",
-  "gap": 0.15,
-  "speed": 1.05,
+  "say": "Wait!",
+  "caption": "*WAIT!*",
+  "gap": 0.1,
+  "speed": 0.98,
+  "gain": 1.12
+ },
+ {
+  "scene": 0,
+  "say": "This ear isn't swollen?",
+  "caption": "This ear isn't *swollen?*",
+  "gap": 0.12,
+  "speed": 1.08,
   "gain": 1.05
  },
  {
   "scene": 0,
-  "say": "The body rebuilt it. Wrong.",
-  "caption": "The body *REBUILT* it. Wrong.",
-  "gap": 0.3,
-  "speed": 1.0,
+  "say": "Nope! The body REBUILT it. Wrong!",
+  "caption": "Nope! The body *REBUILT* it. Wrong!",
+  "gap": 0.25,
+  "speed": 1.08,
   "gain": 1.1
  },
  {
   "scene": 1,
-  "say": "The cartilage in your ear has no blood supply of its own.",
-  "caption": "The cartilage in your ear has *NO* *blood* *supply* of its own.",
-  "gap": 0.18,
-  "speed": 1.12,
-  "gain": 1
+  "say": "The cartilage in your ear has NO blood supply of its own!",
+  "caption": "The cartilage in your ear has *NO* *blood* *supply* of its own!",
+  "gap": 0.12,
+  "speed": 1.18,
+  "gain": 1.02
  },
  {
   "scene": 1,
-  "say": "A thin layer wrapped around it keeps it fed.",
-  "caption": "A thin layer wrapped around it keeps it *fed.*",
-  "gap": 0.25,
+  "say": "Just one thin layer, keeping it fed.",
+  "caption": "Just one thin layer, keeping it *fed.*",
+  "gap": 0.2,
+  "speed": 1.14,
+  "gain": 1
+ },
+ {
+  "scene": 2,
+  "say": "Then, BAM! One hard hit can PEEL that layer off!",
+  "caption": "Then, BAM! One hard hit can *PEEL* that layer off!",
+  "gap": 0.1,
+  "speed": 1.14,
+  "gain": 1.1
+ },
+ {
+  "scene": 2,
+  "say": "And blood fills the gap!",
+  "caption": "And *blood* fills the gap!",
+  "gap": 0.22,
   "speed": 1.12,
-  "gain": 1
- },
- {
-  "scene": 2,
-  "say": "One hard hit can peel that layer off.",
-  "caption": "One hard hit can *PEEL* that layer off.",
-  "gap": 0.12,
-  "speed": 1.08,
-  "gain": 1.05
- },
- {
-  "scene": 2,
-  "say": "And blood fills the gap.",
-  "caption": "And *blood* fills the gap.",
-  "gap": 0.28,
-  "speed": 1.08,
-  "gain": 1
+  "gain": 1.03
  },
  {
   "scene": 3,
-  "say": "Now the cartilage is starving.",
-  "caption": "Now the cartilage is *STARVING.*",
-  "gap": 0.28,
-  "speed": 1.05,
+  "say": "Now the cartilage is STARVING!",
+  "caption": "Now the cartilage is *STARVING!*",
+  "gap": 0.22,
+  "speed": 1.1,
+  "gain": 1.07
+ },
+ {
+  "scene": 4,
+  "say": "Your body rushes to patch it with new cartilage!",
+  "caption": "Your body rushes to patch it with *new* *cartilage!*",
+  "gap": 0.1,
+  "speed": 1.16,
   "gain": 1.03
  },
  {
   "scene": 4,
-  "say": "Your body patches it with new cartilage.",
-  "caption": "Your body patches it with *new* *cartilage.*",
-  "gap": 0.12,
-  "speed": 1.1,
-  "gain": 1
- },
- {
-  "scene": 4,
-  "say": "In hard, lumpy chunks.",
-  "caption": "In hard, *LUMPY* chunks.",
-  "gap": 0.28,
-  "speed": 1.02,
-  "gain": 1.05
+  "say": "In hard, LUMPY chunks!",
+  "caption": "In hard, *LUMPY* chunks!",
+  "gap": 0.25,
+  "speed": 1.08,
+  "gain": 1.08
  },
  {
   "scene": 5,
-  "say": "Doctors can drain it early. Wait too long, and it stays.",
-  "caption": "Doctors can drain it early. Wait too long, and it *STAYS.*",
-  "gap": 0.35,
-  "speed": 1.1,
-  "gain": 1
+  "say": "Doctors can drain it early. But wait too long, and it STAYS!",
+  "caption": "Doctors can drain it early. But wait too long, and it *STAYS!*",
+  "gap": 0.3,
+  "speed": 1.16,
+  "gain": 1.05
  },
  {
   "scene": 6,
-  "say": "Here's the odd detail.",
+  "say": "Here's the odd detail!",
   "caption": "Here's the odd detail:",
-  "gap": 0.42,
-  "speed": 0.95,
+  "gap": 0.35,
+  "speed": 1.0,
+  "gain": 1.1
+ },
+ {
+  "scene": 7,
+  "say": "A bronze boxer from ancient Greece has the SAME ears!",
+  "caption": "A bronze boxer from ancient Greece has the *SAME* *ears!*",
+  "gap": 0.14,
+  "speed": 1.14,
+  "gain": 1.05
+ },
+ {
+  "scene": 7,
+  "say": "And he's over two thousand years old!",
+  "caption": "And he's over *2,000* years old!",
+  "gap": 0.3,
+  "speed": 1.12,
   "gain": 1.08
  },
  {
-  "scene": 7,
-  "say": "A bronze boxer from ancient Greece has the same ears.",
-  "caption": "A bronze boxer from ancient Greece has the *same* *ears.*",
-  "gap": 0.18,
-  "speed": 1.08,
-  "gain": 1
- },
- {
-  "scene": 7,
-  "say": "He's over two thousand years old.",
-  "caption": "He's over *2,000* years old.",
-  "gap": 0.35,
-  "speed": 1.05,
+  "scene": 8,
+  "say": "Would you wear them with PRIDE?",
+  "caption": "Would you wear them with *PRIDE?*",
+  "gap": 0.12,
+  "speed": 1.1,
   "gain": 1.05
  },
  {
   "scene": 8,
-  "say": "Would you wear them with pride?",
-  "caption": "Would you wear them with *PRIDE?*",
-  "gap": 0.15,
-  "speed": 1.05,
-  "gain": 1.03
- },
- {
-  "scene": 8,
-  "say": "Or wear the headgear?",
+  "say": "Or wear the HEADGEAR?",
   "caption": "Or wear the *HEADGEAR?*",
   "gap": 0,
-  "speed": 1.02,
-  "gain": 1.08
+  "speed": 1.06,
+  "gain": 1.1
  }
 ]
